@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background:
+    radial-gradient(circle at top, rgba(45, 212, 254, 0.12), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(20, 184, 166, 0.08), transparent 28%),
+    #0A0E17;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(10, 14, 23, 0.94) 0%, rgba(10, 14, 23, 0.98) 100%),
+    radial-gradient(circle at 20% 20%, rgba(45, 212, 254, 0.08), transparent 24%),
+    radial-gradient(circle at 80% 0%, rgba(20, 184, 166, 0.08), transparent 20%);
+  color: #F1F5F9;
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* subtle grid texture for section backgrounds */
+.grid-texture {
+  background-image:
+    linear-gradient(rgba(45, 212, 254, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 254, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Terminal window signature component */
+.term {
+  background: #0D1320;
+  border: 1px solid #2A3650;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  font-family: var(--font-jetbrains), monospace;
+}
+
+.term-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0.9rem;
+  background: #131A2A;
+  border-bottom: 1px solid #2A3650;
+}
+
+.term-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 9999px;
+}
+
+/* Section label / eyebrow */
+.eyebrow {
+  font-family: var(--font-jakarta), sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: #2DD4FE;
+}
+
+/* Coverage bar track */
+.coverage-track {
+  height: 6px;
+  width: 100%;
+  background: #1B2436;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.coverage-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #14B8A6, #2DD4FE);
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2DD4FE;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
